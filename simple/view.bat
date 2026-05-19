@@ -1,1 +1,0 @@
-osgviewer axes.osgt --window 100 100 800 800 %1

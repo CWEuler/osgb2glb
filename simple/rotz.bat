@@ -1,1 +1,0 @@
-osgconv -o %2-0,0,1 --use-world-frame %1 %1

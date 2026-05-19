@@ -1,5 +1,9 @@
 output/
 output_3d/
+3d/
+simple/
+.claude/
+openspec/
 __pycache__/
 *.pyc
 .env
