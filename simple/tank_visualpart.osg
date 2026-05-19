@@ -1,0 +1,292 @@
+Group {
+  name "hand-made tank - Marjamaa"
+  nodeMask 0xffffffff
+  cullingActive TRUE
+  num_children 1
+  Geode {
+    name "g0"
+    nodeMask 0xffffffff
+    cullingActive TRUE
+    num_drawables 1
+    Geometry {
+      DataVariance STATIC
+      StateSet {
+        DataVariance STATIC
+        rendering_hint DEFAULT_BIN
+        renderBinMode INHERIT
+        Material {
+          name "acmat_0"
+          ColorMode OFF
+          ambientColor 0.2 0.2 0.2 1
+          diffuseColor 0.6 0.6 0.6 1
+          specularColor 0.33 0.33 0.33 1
+          emissionColor 0 0 0 1
+          shininess 7.68
+        }
+      }
+      supportsDisplayList FALSE
+      useDisplayList FALSE
+      useVertexBufferObjects FALSE
+      PrimitiveSets 1
+      {
+        DrawElementsUShort TRIANGLES 10
+        {
+          0 1 2 
+		  0 2 3
+		  4 5 6
+		  4 6 7
+		  8 9 10
+		  8 10 11
+		  12 13 14
+		  12 14 15
+		  16 17 18
+		  16 18 19
+        }
+      }
+      VertexArray Vec3Array 20
+      {
+        12 -9 0
+		12 9 0
+		11 8 -2
+		11 -8 -2
+		12 9 0
+		-12 9 0
+		-11 8 -2
+		11 8 -2
+		-12 9 0
+		-12 -9 0
+		-11 -8 -2
+		-11 8 -2
+		-12 -9 0
+		12 -9 0
+		11 -8 -2
+		-11 -8 -2
+		11 8 -2
+		-11 8 -2
+		-11 -8 -2
+		11 -8 -2
+      }
+      NormalBinding PER_VERTEX
+      NormalArray Vec3Array 20
+      {
+        1 0 0
+        1 0 0
+        1 0 0
+		1 0 0
+		0 1 0
+		0 1 0
+		0 1 0
+		0 1 0
+		-1 0 0
+		-1 0 0
+		-1 0 0
+		-1 0 0
+		0 -1 0
+		0 -1 0
+		0 -1 0
+		0 -1 0
+		0 0 -1
+		0 0 -1
+		0 0 -1
+		0 0 -1
+      }
+    }
+  }
+  MatrixTransform {
+     name "turret_xform"
+     DataVariance STATIC
+     referenceFrame RELATIVE
+     Matrix { 1.0 0.0 0.0  0.0
+	          0.0 1.0 0.0  0.0
+			  0.0 0.0 1.0  0.0
+			  0.0 0.0 -2.0 1.0 }
+     num_children 2
+	 MatrixTransform {
+	    name "gun_xform"
+		DataVariance STATIC
+		referenceFrame RELATIVE
+		Matrix { 1.0 0.0 0.0 0.0
+		         0.0 1.0 0.0 0.0
+				 0.0 0.0 1.0 0.0
+				 5.0 0.0 -1.0 1.0 }
+	    num_children 1
+		Geode {
+		   name "gun_geode"
+		   nodemask 0xffffffff
+		   cullingActive TRUE
+		   num_drawables 1
+		   Geometry {
+		      DataVariance STATIC
+			  StateSet {
+			     DataVariance STATIC
+				 rendering_hint DEFAULT_BIN
+				 renderBinMode INHERIT
+				 Material {
+				   name "acmat_2"
+				   ColorMode OFF
+				   ambientColor 0.0 0.2 0.0 1.0
+				   diffuseColor 0.0 0.6 0.0 1.0
+				   specularColor 0.33 0.33 0.33 1.0
+				   emissionColor 0.0 0.0 0.0 1.0
+				   shininess 7.68
+				 }
+			   }
+			   supportsDisplayList FALSE
+			   useDisplayList FALSE
+			   useVertexBufferObjects FALSE
+			   PrimitiveSets 1
+			   {
+			     DrawElementsUShort TRIANGLES 10
+				 {
+                    0 1 2 
+	 	            0 2 3
+		            4 5 6
+		            4 6 7
+		            8 9 10
+		            8 10 11
+		            12 13 14
+		            12 14 15
+		            16 17 18
+		            16 18 19
+				 }
+			   }
+			   VertexArray Vec3Array 20
+			   {
+			      0   0.3  0.3
+				  15  0.3  0.3
+				  15  0.3 -0.3
+				  0   0.3 -0.3
+				  0   0.3 -0.3
+				  15  0.3 -0.3
+				  15 -0.3 -0.3
+				  0  -0.3 -0.3
+				  0  -0.3 -0.3
+				  15 -0.3 -0.3
+				  15 -0.3  0.3
+				  0  -0.3  0.3
+				  0  -0.3  0.3
+				  15 -0.3  0.3
+				  15  0.3  0.3
+				  0   0.3  0.3
+				  15  0.3  0.3
+				  15  0.3 -0.3
+				  15 -0.3 -0.3
+				  15 -0.3  0.3
+			   }
+			   NormalBinding PER_VERTEX
+			   NormalArray Vec3Array 20
+			   {
+			      0 1 0
+				  0 1 0
+				  0 1 0
+				  0 1 0
+				  0 0 -1
+				  0 0 -1
+				  0 0 -1
+				  0 0 -1
+				  0 -1 0
+				  0 -1 0
+				  0 -1 0
+				  0 -1 0
+				  0 0 1
+				  0 0 1
+				  0 0 1
+				  0 0 1
+				  1 0 0
+				  1 0 0
+				  1 0 0
+				  1 0 0
+			   }
+		   }
+		}
+	 }
+	 Geode {
+      name "turret_geode"
+      nodeMask 0xffffffff
+      cullingActive TRUE
+      num_drawables 1
+      Geometry {
+      DataVariance STATIC
+      StateSet {
+        DataVariance STATIC
+        rendering_hint DEFAULT_BIN
+        renderBinMode INHERIT
+        Material {
+          name "acmat_1"
+          ColorMode OFF
+          ambientColor 0.2 0.0 0.0 1
+          diffuseColor 0.6 0.0 0.0 1
+          specularColor 0.33 0.33 0.33 1
+          emissionColor 0 0 0 1
+          shininess 7.68
+        }
+      }
+      supportsDisplayList FALSE
+      useDisplayList FALSE
+      useVertexBufferObjects FALSE
+      PrimitiveSets 1
+      {
+        DrawElementsUShort TRIANGLES 10
+        {
+          0 1 2 
+	 	  0 2 3
+		  4 5 6
+		  4 6 7
+		  8 9 10
+		  8 10 11
+		  12 13 14
+		  12 14 15
+		  16 17 18
+		  16 18 19
+        }
+      }
+      VertexArray Vec3Array 20
+      {
+        5 -4 0
+		5 4 0
+		5 4 -2
+		5 -4 -2
+		5 4 0
+		-5 4 0
+		-5 4 -2
+		5 4 -2
+		-5 4 0
+		-5 -4 0
+		-5 -4 -2
+		-5 4 -2
+		-5 -4 0
+		5 -4 0
+		5 -4 -2
+		-5 -4 -2
+		5 4 -2
+		-5 4 -2
+		-5 -4 -2
+		5 -4 -2
+      }
+      NormalBinding PER_VERTEX
+      NormalArray Vec3Array 20
+      {
+        1 0 0
+        1 0 0
+        1 0 0
+		1 0 0
+		0 1 0
+		0 1 0
+		0 1 0
+		0 1 0
+		-1 0 0
+		-1 0 0
+		-1 0 0
+		-1 0 0
+		0 -1 0
+		0 -1 0
+		0 -1 0
+		0 -1 0
+		0 0 -1
+		0 0 -1
+		0 0 -1
+	    0 0 -1
+      }
+	}
+  }
+}

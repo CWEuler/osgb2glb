@@ -1,0 +1,5 @@
+output/
+output_3d/
+__pycache__/
+*.pyc
+.env
